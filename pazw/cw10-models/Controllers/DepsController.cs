@@ -4,8 +4,9 @@ namespace cw10_models.Controllers
 {
     public class DepsController : Controller
     {
+        
         // GET: DepsController
-        public ActionResult Index()
+        public ActionResult List()
         {
             return View();
         }
