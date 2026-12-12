@@ -15,6 +15,8 @@ public class Student
     [DisplayName("Nazwisko")]
     [Required(ErrorMessage = "Musisz podać nazwisko")]
     public string Lastname { get; set; }
+    
+    [DisplayName("Wybierz wydział")]
     public int DepartmentId { get; set; }
     
     [DisplayName("Wiek")]
