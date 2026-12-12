@@ -9,6 +9,7 @@
                 <th>Imię</th>
                 <th>Nazwisko</th>
                 <th>Wiek</th>
+                <th> ---- </th>
             </tr>
         </thead>
         <tbody>
@@ -21,6 +22,9 @@
                     <td>@s.Firstname</td>
                     <td>@s.Lastname</td>
                     <td>@s.Age</td>
+                    <td>
+                        <a class="btn btn-outline-danger" asp-action="Delete" asp-route-id=@s.Id>USUŃ</a>
+                    </td>
                 </tr>
             }
         </tbody>

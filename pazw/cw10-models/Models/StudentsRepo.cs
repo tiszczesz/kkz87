@@ -50,4 +50,15 @@ public class StudentsRepo
         command.ExecuteNonQuery();
         conn.Close();
     }
+
+    public void DeleteStudent(int id)
+    {
+        using SqliteConnection conn = new SqliteConnection(connString);
+        using SqliteCommand command = conn.CreateCommand();
+        conn.Open();
+        command.CommandText = @"DELETE FROM Students WHERE id=@id;";        
+        command.Parameters.AddWithValue("@id", @id);
+        command.ExecuteNonQuery();
+        conn.Close();
+    }
 }
