@@ -1,5 +1,26 @@
-﻿@*
-    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
-*@
-@{
-}
+﻿@model Student
+
+<h3>Dodawnie studenta</h3>
+<form asp-action="AddStudent" method="post">
+    <div class="m-2 row">
+        <label class="col-3 text-end" asp-for="Firstname"></label>
+        <input class="col-6" asp-for="Firstname" />
+        <span asp-validation-for="Firstname"></span>
+    </div>
+        <div class="m-2 row">
+        <label class="col-3 text-end" asp-for="Lastname"></label>
+        <input class="col-6" asp-for="Lastname" />
+        <span asp-validation-for="Lastname"></span>
+    </div>
+        <div class="m-2 row">
+        <label class="col-3 text-end" asp-for="Age"></label>
+        <input class="col-6" asp-for="Age" />
+        <span asp-validation-for="Age"></span>
+    </div>
+        <div class="m-2 row">
+        <label class="col-3 text-end" asp-for="DepartmentId"></label>
+        <select asp-for="DepartmentId">
+
+        </select>
+    </div>
+</form>
