@@ -33,4 +33,17 @@ public class DepsRepo
         conn.Close();
         return departments;
     }
+
+    public void InsertDepartment(Department department)
+    {
+        using SqliteConnection conn = new SqliteConnection(connString);
+        using SqliteCommand command = conn.CreateCommand();
+        command.CommandText = @"
+            INSERT INTO Departments(name, description)
+            VALUES(@name, @description);";
+        command.Parameters.AddWithValue("@name", department.Name);
+        command.Parameters.AddWithValue("@description", department.Description);
+        conn.Open();
+        command.ExecuteNonQuery();
+    }
 }

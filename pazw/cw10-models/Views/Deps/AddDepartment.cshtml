@@ -1,0 +1,18 @@
+@model Department
+
+<h3>Dodawanie wydziału</h3>
+<form asp-action="AddDepartment" method="post">
+    <div class="m-2 row">
+        <label class="col-3 text-end" asp-for="Name"></label>
+        <input class="col-6" asp-for="Name" />
+        <span class="col-3 text-danger" asp-validation-for="Name"></span>
+    </div>
+    <div class="m-2 row">
+        <label class="col-3 text-end" asp-for="Description"></label>
+        <input class="col-6" asp-for="Description" />
+        <span class="col-3 text-danger" asp-validation-for="Description"></span>
+    </div>
+    <div class="m-2 row">
+        <button class="offset-3 col-6 btn btn-outline-primary" type="submit">Dodaj wydział</button>
+    </div>
+</form>

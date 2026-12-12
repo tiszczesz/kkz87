@@ -17,5 +17,22 @@ namespace cw10_models.Controllers
             return View(deps);
         }
 
+        [HttpGet]
+        public IActionResult AddDepartment()
+        {
+            return View();
+        }
+
+        [HttpPost]
+        public IActionResult AddDepartment(Department department)
+        {
+            if (ModelState.IsValid)
+            {
+                _repo.InsertDepartment(department);
+                return RedirectToAction(nameof(List));
+            }
+
+            return View(department);
+        }
     }
 }
