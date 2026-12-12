@@ -1,0 +1,26 @@
+﻿@model List<Department>
+
+<h2>Lista Wydziałów</h2>
+<section class="container">
+    <table class="table table-striped">
+        <thead>
+            <tr>
+                <th>Lp</th>
+                <th>Nazwa</th>
+                <th>Opis</th>               
+            </tr>
+        </thead>
+        <tbody>
+            @{ int lp = 0;}
+            @foreach(Department s in Model)
+            {
+                lp++;
+                <tr>
+                    <td>@lp</td>
+                    <td>@s.Name</td>
+                    <td>@s.Description</td>                    
+                </tr>
+            }
+        </tbody>
+    </table>
+</section>

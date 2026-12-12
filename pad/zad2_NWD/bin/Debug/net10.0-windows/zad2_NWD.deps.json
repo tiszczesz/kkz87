@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "zad2_NWD/1.0.0": {
+        "runtime": {
+          "zad2_NWD.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "zad2_NWD/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

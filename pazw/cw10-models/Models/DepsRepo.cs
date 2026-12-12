@@ -26,8 +26,7 @@ public class DepsRepo
                 {
                     Id = reader.GetInt32(0),
                     Name = reader.GetString(1),
-                    Description = reader.GetString(2),
-                   
+                    Description = reader.GetString(2),                   
                 }
             );
         }

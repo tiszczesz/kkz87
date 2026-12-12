@@ -34,7 +34,7 @@ namespace cw3_galeria
                 Image imgControl = new Image();
                 imgControl.Source = new BitmapImage(new Uri(pathRel, UriKind.Relative));
                 imgControl.Width = 300;
-                imgControl.Visibility = image.category==1 ? Visibility.Visible : Visibility.Collapsed;
+               // imgControl.Visibility = image.category==1 ? Visibility.Visible : Visibility.Collapsed;
                 imgControl.Height = 200;
                 imgControl.Margin = new Thickness(5);
                 WrapFlex.Children.Add(imgControl);
