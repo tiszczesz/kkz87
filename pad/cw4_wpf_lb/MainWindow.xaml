@@ -23,6 +23,7 @@
              <ListBox x:Name="lbContacts" ></ListBox>
             <Button Content="Usuń kontakt" Click="DeleteContact"/>
             <Button Content="Wyczyść kontakty" Click="RemoveAll"/>
+            <Button Content="Edytuj kontakt"/>
            
         </StackPanel>
        
