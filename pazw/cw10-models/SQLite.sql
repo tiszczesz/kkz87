@@ -1,20 +1,21 @@
 -- SQLite
 CREATE TABLE Students(
-  id Integer ,
+  id Integer PRIMARY KEY ,
   firstname VARCHAR(50),
   lastname VARCHAR(50),
+  departmentId Integer,
   age Integer
   );
-
-INSERT INTO Students (id, firstname, lastname, age) VALUES
-  (1, 'Jan', 'Kowalski', 20),
-  (2, 'Anna', 'Nowak', 22),
-  (3, 'Piotr', 'Wiśniewski', 21),
-  (4, 'Maria', 'Wójcik', 19),
-  (5, 'Krzysztof', 'Kozłowski', 23),
-  (6, 'Katarzyna', 'Jankowska', 20),
-  (7, 'Tomasz', 'Mazur', 24),
-  (8, 'Magdalena', 'Krawczyk', 21),
-  (9, 'Paweł', 'Piotrowski', 22),
-  (10, 'Aleksandra', 'Grabowska', 19);
+DROP TABLE Students
+INSERT INTO Students (firstname, lastname, departmentId, age) VALUES
+  ( 'Jan', 'Kowalski', 1, 20),
+  ( 'Anna', 'Nowak', 2, 22),
+  ( 'Piotr', 'Wiśniewski', 1, 21),
+  ( 'Maria', 'Wójcik', 3, 19),
+  ( 'Krzysztof', 'Kozłowski', 2, 23),
+  ( 'Katarzyna', 'Jankowska', 3, 20),
+  ( 'Tomasz', 'Mazur', 1, 24),
+  ( 'Magdalena', 'Krawczyk', 2, 21),
+  ( 'Paweł', 'Piotrowski', 3, 22),
+  ( 'Aleksandra', 'Grabowska', 1, 19);
 
