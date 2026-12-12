@@ -20,6 +20,18 @@ namespace cw10_models.Controllers
             var students = _repo.GetStudents();
             return View(students);
         }
+        //pusty formularz do dodania studenta
+        [HttpGet]
+        public IActionResult AddStudent()
+        {
+            return View();
+        }
 
+        //submit po uzupełnieniu formularza
+        [HttpPost]
+        public IActionResult AddStudent(Student student)
+        {
+            return View();
+        }
     }
 }
