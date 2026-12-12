@@ -14,5 +14,9 @@ namespace cw4_wpf_lb.Models
             _filePath = filePath;
             Contacts = File.ReadAllLines(_filePath).ToList();
         }
+        public void SaveContacts()
+        {
+            File.WriteAllLines(_filePath, Contacts);
+        }
     }
 }

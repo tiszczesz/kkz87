@@ -17,8 +17,14 @@
         </Grid.ColumnDefinitions>
         <StackPanel Orientation="Horizontal" Grid.Column="0" Grid.Row="0">
             <TextBox x:Name="tbName" Width="200"/>
-            <Button Content="Dodaj kontakt"/>
+            <Button Content="Dodaj kontakt" Click="AddContact"/>
         </StackPanel>
-        <ListBox x:Name="lbContacts" Grid.Row="1" Grid.Column="0"></ListBox>
+        <StackPanel Orientation="Vertical" Grid.Row="1" Grid.Column="0">
+             <ListBox x:Name="lbContacts" ></ListBox>
+            <Button Content="Usuń kontakt" Click="DeleteContact"/>
+            <Button Content="Wyczyść kontakty" Click="RemoveAll"/>
+           
+        </StackPanel>
+       
     </Grid>
 </Window>
