@@ -4,9 +4,27 @@
         xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
         xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
         xmlns:local="clr-namespace:Ark4_cezar.WPF"
+        Background="#5F9EA0"
         mc:Ignorable="d"
         Title="MainWindow" Height="450" Width="800">
-    <Grid>
+    <Canvas>
+        <Label Content="Podaj wartość klucza" Canvas.Left="78"
+               Foreground="#FAEBD7"
+               FontSize="26"
+               Canvas.Top="33" />
+        <Label Content="Tekst zaszyfrowany" Canvas.Left="460"
+            Foreground="#FAEBD7"
+            FontSize="26"
+            Canvas.Top="33" HorizontalAlignment="Left" VerticalAlignment="Center"/>
+        <TextBox  Canvas.Left="193" TextWrapping="Wrap" Text="TextBox" Canvas.Top="90" Width="120"/>
+        <Label Content="Podaj Tekst" Canvas.Left="78"
+            Foreground="#FAEBD7"
+            FontSize="26"
+            Canvas.Top="139" HorizontalAlignment="Center" VerticalAlignment="Top"/>
+        <TextBox            
+            AcceptsReturn="True" VerticalScrollBarVisibility="Auto"
+            Canvas.Left="87" TextWrapping="Wrap" 
+            Text="TextBox" Canvas.Top="189" Width="302" Height="138"/>
 
-    </Grid>
+    </Canvas>
 </Window>
