@@ -7,24 +7,47 @@
         Background="#5F9EA0"
         mc:Ignorable="d"
         Title="MainWindow" Height="450" Width="800">
+    <Window.Resources>
+        <Style x:Key="ButtonStyle" TargetType="Button">
+            <Setter Property="Background" Value="#ADD8E6"/>
+        </Style>
+    </Window.Resources>
+
     <Canvas>
-        <Label Content="Podaj wartość klucza" Canvas.Left="78"
+        <Label Content="Podaj wartość klucza" Canvas.Left="37"
                Foreground="#FAEBD7"
                FontSize="26"
-               Canvas.Top="33" />
+               Canvas.Top="33" HorizontalAlignment="Left" VerticalAlignment="Center" />
         <Label Content="Tekst zaszyfrowany" Canvas.Left="460"
             Foreground="#FAEBD7"
             FontSize="26"
             Canvas.Top="33" HorizontalAlignment="Left" VerticalAlignment="Center"/>
-        <TextBox  Canvas.Left="193" TextWrapping="Wrap" Text="TextBox" Canvas.Top="90" Width="120"/>
-        <Label Content="Podaj Tekst" Canvas.Left="78"
+        <TextBox  Canvas.Left="160" TextWrapping="Wrap"  Canvas.Top="91" Width="120"/>
+        <Label Content="Podaj Tekst" Canvas.Left="48"
             Foreground="#FAEBD7"
             FontSize="26"
-            Canvas.Top="139" HorizontalAlignment="Center" VerticalAlignment="Top"/>
+            Canvas.Top="122" HorizontalAlignment="Left" VerticalAlignment="Top"/>
         <TextBox            
             AcceptsReturn="True" VerticalScrollBarVisibility="Auto"
-            Canvas.Left="87" TextWrapping="Wrap" 
-            Text="TextBox" Canvas.Top="189" Width="302" Height="138"/>
+            Canvas.Left="36" TextWrapping="Wrap" 
+            Text="TextBox" Canvas.Top="172" Width="341" Height="138" HorizontalAlignment="Left" VerticalAlignment="Center"/>
+        <Button Style="{StaticResource ButtonStyle}" Canvas.Left="385" Canvas.Top="217"                 
+                 HorizontalAlignment="Left" 
+                VerticalAlignment="Center" Width="66">
+            Zaszyfruj
+        </Button>
+        <Button Style="{StaticResource ButtonStyle}" Canvas.Left="489" Canvas.Top="359"                 
+            Width="257" Content="Zapisz szyfr do pliku" HorizontalAlignment="Left" VerticalAlignment="Center" Height="28"/>
+
+        <Border Canvas.Left="469" Canvas.Top="83" Height="251" Width="284" 
+                  BorderThickness="2" CornerRadius="20" Padding="10"
+                    BorderBrush="#FFD4D2A2" HorizontalAlignment="Left" VerticalAlignment="Center"  >
+
+
+            <Label Content="Labeldfg dfg dfg fdg dg df"
+               Canvas.Left="484" Canvas.Top="122" Height="212" Width="269" 
+             />
+        </Border>
 
     </Canvas>
 </Window>
