@@ -6,13 +6,13 @@ namespace ark4_cezar.Console
 {
     public class Cezar
     {
-        private char EncryptChar(char c,int key)
+        private char EncryptChar(char c, int key)
         {
             key = key % 26;
             if (char.IsLetter(c))
             {
                 char result = (char)(c + key);
-                if(result > 'z')
+                if (result > 'z')
                 {
                     result = (char)(result - 26);
                 }
