@@ -8,4 +8,8 @@
     <UseWPF>true</UseWPF>
   </PropertyGroup>
 
+  <ItemGroup>
+    <ProjectReference Include="..\ark4_cezar.Console\ark4_cezar.Console.csproj" />
+  </ItemGroup>
+
 </Project>

@@ -8,9 +8,18 @@ namespace ark4_cezar.Console
     {
         private char EncryptChar(char c,int key)
         {
+            key = key % 26;
             if (char.IsLetter(c))
             {
                 char result = (char)(c + key);
+                if(result > 'z')
+                {
+                    result = (char)(result - 26);
+                }
+                else if (result < 'a')
+                {
+                    result = (char)(result + 26);
+                }
                 return result;
             }
             return c;
@@ -24,5 +33,6 @@ namespace ark4_cezar.Console
             }
             return sb.ToString();
         }
+
     }
 }
