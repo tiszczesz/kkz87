@@ -6,7 +6,7 @@
         xmlns:local="clr-namespace:Ark4_cezar.WPF"
         Background="#5F9EA0"
         mc:Ignorable="d"
-        Title="MainWindow" Height="450" Width="800">
+        Title="Szyfrowanie. Wykonane przez XXXXXXXX" Height="450" Width="800">
     <Window.Resources>
         <Style x:Key="ButtonStyle" TargetType="Button">
             <Setter Property="Background" Value="#ADD8E6"/>
@@ -22,32 +22,39 @@
             Foreground="#FAEBD7"
             FontSize="26"
             Canvas.Top="33" HorizontalAlignment="Left" VerticalAlignment="Center"/>
-        <TextBox  Canvas.Left="160" TextWrapping="Wrap"  Canvas.Top="91" Width="120"/>
+        <TextBox  Canvas.Left="160" 
+                  x:Name="KeyTextBox"
+                  TextWrapping="Wrap"  Canvas.Top="91" Width="120"/>
         <Label Content="Podaj Tekst" Canvas.Left="48"
             Foreground="#FAEBD7"
             FontSize="26"
             Canvas.Top="122" HorizontalAlignment="Left" VerticalAlignment="Top"/>
-        <TextBox            
+        <TextBox x:Name="InputTextBox"
             AcceptsReturn="True" VerticalScrollBarVisibility="Auto"
             Canvas.Left="36" TextWrapping="Wrap" 
-            Text="TextBox" Canvas.Top="172" Width="341" Height="138" HorizontalAlignment="Left" VerticalAlignment="Center"/>
+            Canvas.Top="172" Width="341" Height="138"
+                 HorizontalAlignment="Left" VerticalAlignment="Center"/>
         <Button Style="{StaticResource ButtonStyle}" Canvas.Left="385" Canvas.Top="217"                 
                  HorizontalAlignment="Left" 
-                VerticalAlignment="Center" Width="66">
+                VerticalAlignment="Center" Width="66" Click="EncodeButton">
             Zaszyfruj
         </Button>
         <Button Style="{StaticResource ButtonStyle}" Canvas.Left="489" Canvas.Top="359"                 
-            Width="257" Content="Zapisz szyfr do pliku" HorizontalAlignment="Left" VerticalAlignment="Center" Height="28"/>
+            Width="257" Content="Zapisz szyfr do pliku" HorizontalAlignment="Left" VerticalAlignment="Center" Height="28" Click="Button_Click"/>
 
         <Border Canvas.Left="469" Canvas.Top="83" Height="251" Width="284" 
                   BorderThickness="2" CornerRadius="20" Padding="10"
                     BorderBrush="#FFD4D2A2" HorizontalAlignment="Left" VerticalAlignment="Center"  >
 
 
-            <Label Content="Labeldfg dfg dfg fdg dg df"
+
+            <Label x:Name="OutputLabel" Content=""
+                   Foreground="AliceBlue"
                Canvas.Left="484" Canvas.Top="122" Height="212" Width="269" 
              />
         </Border>
+        <Button Style="{StaticResource ButtonStyle}" Canvas.Left="37" Canvas.Top="331"                 
+            Width="257" Content="Wczytaj z pliku" Height="28" Click="Load_Button" HorizontalAlignment="Left" VerticalAlignment="Top"/>
 
     </Canvas>
 </Window>
