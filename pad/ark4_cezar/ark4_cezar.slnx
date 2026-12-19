@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="ark4_cezar.Console/ark4_cezar.Console.csproj" />
+  <Project Path="ark4_cezar.Tests/ark4_cezar.Tests.csproj" />
+  <Project Path="Ark4_cezar.WPF/Ark4_cezar.WPF.csproj" />
+</Solution>
